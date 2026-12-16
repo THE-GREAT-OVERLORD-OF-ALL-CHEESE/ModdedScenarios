@@ -1,0 +1,15 @@
+﻿{
+  "$schema": "https://gitlab.com/vtolvr-mods/ModLoader/-/raw/release/schema.json",
+  "Title": "Modded Scenarios",
+  "Description": "Mods in scenarios? Its more likely than you think...",
+  "PreviewImageUrl": "https://vtolvr-mods.com/static/img/Logo.png",
+  "DependenciesIds": [
+    "420"
+  ],
+  "MetaData": {
+    "DllName": "ModdedScenarios.dll",
+    "AllowLoadOnStart": true,
+    "ShowOnMainList": true,
+    "DllHash": ""
+  }
+}
